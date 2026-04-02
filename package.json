@@ -1,0 +1,19 @@
+{
+  "name": "agent-memory",
+  "version": "1.0.0",
+  "description": "A small CLI assistant that stores and retrieves conversation memories with mem0 and OpenAI.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --check app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "mem0ai": "^2.4.5",
+    "openai": "^6.33.0"
+  }
+}
